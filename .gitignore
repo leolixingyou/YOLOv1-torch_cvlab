@@ -45,6 +45,12 @@ models/
 data/images/
 data/annotations/
 
+# YOLOv8 training outputs
+yolov8_ultralytics/runs/
+yolov8_ultralytics/coco_mini_yolo/images/
+yolov8_ultralytics/coco_mini_yolo/labels/
+yolov8_ultralytics/*.log
+
 # OS
 .DS_Store
 Thumbs.db
